@@ -1,0 +1,16 @@
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.exe
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.deps.json
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.runtimeconfig.json
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.runtimeconfig.dev.json
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.dll
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\ref\LibrarySystem.dll
+P:\3-МД-2\Медведев Андрей\LibrarySystem\bin\Debug\net5.0-windows\LibrarySystem.pdb
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.csproj.AssemblyReference.cache
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.AssemblyInfoInputs.cache
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.AssemblyInfo.cs
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.csproj.CoreCompileInputs.cache
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.dll
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\ref\LibrarySystem.dll
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.pdb
+P:\3-МД-2\Медведев Андрей\LibrarySystem\obj\Debug\net5.0-windows\LibrarySystem.genruntimeconfig.cache
